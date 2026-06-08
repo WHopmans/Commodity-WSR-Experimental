@@ -1,0 +1,19 @@
+{
+  "intel_median_noise_rad": 0.9050858822978008,
+  "cyw43455_noise_rad": 1.78,
+  "uniform_limit_rad": 1.8137993642342178,
+  "ratio_cyw_intel": 1.9666641970825989,
+  "intel_noise_distribution": "Gaussian",
+  "per_dataset": [
+    {
+      "name": "data_10cm_1",
+      "noise_std": 0.8222326567268747,
+      "n_packets": 1407
+    },
+    {
+      "name": "data_50cm_1",
+      "noise_std": 0.987939107868727,
+      "n_packets": 981
+    }
+  ]
+}

@@ -1,0 +1,1466 @@
+{
+  "run_1": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.30367198510456,
+      "groundtruth_elevation": 89.56599881361379,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 12918,
+      "Packets_Used": 12917,
+      "Reverse_channel_packets": 12918,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.247768,
+      "time(sec)": 0.34897521138191223
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 1.0,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 142.6969757080078,
+          "azimuth_error": -142.69631958007812,
+          "elevation_error": -0.43399810791015625,
+          "estimated_azimuth": 180.0,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0027777777777777766
+        },
+        "2": {
+          "Total_aoaError": 134.67474365234375,
+          "azimuth_error": -134.67404174804688,
+          "elevation_error": -0.43399810791015625,
+          "estimated_azimuth": 171.97772216796875,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0027777777777777766
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_2": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.307113454812445,
+      "groundtruth_elevation": 89.56599787710054,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 12789,
+      "Packets_Used": 12788,
+      "Reverse_channel_packets": 12789,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.247512,
+      "time(sec)": 0.3588533103466034
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 1.0,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 142.69354248046875,
+          "azimuth_error": -142.69288635253906,
+          "elevation_error": -0.4340057373046875,
+          "estimated_azimuth": 180.0,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.002777777777777779
+        },
+        "2": {
+          "Total_aoaError": 134.6713104248047,
+          "azimuth_error": -134.6706085205078,
+          "elevation_error": -0.4340057373046875,
+          "estimated_azimuth": 171.97772216796875,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.002777777777777779
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_3": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.308734313388534,
+      "groundtruth_elevation": 89.56598446875152,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 12955,
+      "Packets_Used": 12954,
+      "Reverse_channel_packets": 12955,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.24892,
+      "time(sec)": 0.37979528307914734
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 1.0,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 142.69192504882812,
+          "azimuth_error": -142.69126892089844,
+          "elevation_error": -0.43401336669921875,
+          "estimated_azimuth": 180.0,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0027777777777777727
+        },
+        "2": {
+          "Total_aoaError": 134.669677734375,
+          "azimuth_error": -134.66897583007812,
+          "elevation_error": -0.43401336669921875,
+          "estimated_azimuth": 171.97772216796875,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0027777777777777727
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_4": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.30897552508752,
+      "groundtruth_elevation": 89.56595368693391,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 8279,
+      "Packets_Used": 8278,
+      "Reverse_channel_packets": 8279,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.184796,
+      "time(sec)": 0.3583865165710449
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 1.0,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 142.69168090820312,
+          "azimuth_error": -142.69102478027344,
+          "elevation_error": -0.43404388427734375,
+          "estimated_azimuth": 180.0,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0027777777777777735
+        },
+        "2": {
+          "Total_aoaError": 134.66944885253906,
+          "azimuth_error": -134.6687469482422,
+          "elevation_error": -0.43404388427734375,
+          "estimated_azimuth": 171.97772216796875,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0027777777777777735
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_5": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.303073065120955,
+      "groundtruth_elevation": 89.56598622263736,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.0,
+        "y": 0.0,
+        "yaw": 0.0,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 12704,
+      "Packets_Used": 12703,
+      "Reverse_channel_packets": 12704,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.247256,
+      "time(sec)": 0.3439578711986542
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 1.0,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 142.6975860595703,
+          "azimuth_error": -142.69692993164062,
+          "elevation_error": -0.43401336669921875,
+          "estimated_azimuth": 180.0,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.002777777777777782
+        },
+        "2": {
+          "Total_aoaError": 134.6753387451172,
+          "azimuth_error": -134.6746368408203,
+          "elevation_error": -0.43401336669921875,
+          "estimated_azimuth": 171.97772216796875,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.002777777777777782
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_6": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.31233396037503,
+      "groundtruth_elevation": 89.56592120105545,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.006894137240039474,
+        "y": 7.123757642046218e-05,
+        "yaw": 0.018965699104043682,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.006894137240039474,
+        "y": 7.123757642046218e-05,
+        "yaw": 0.018965699104043682,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 10856,
+      "Packets_Used": 10855,
+      "Reverse_channel_packets": 10856,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.24444,
+      "time(sec)": 0.3735811710357666
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.33426883816719055,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 166.7550811767578,
+          "azimuth_error": -166.7545166015625,
+          "elevation_error": -0.43408203125,
+          "estimated_azimuth": -155.9331512451172,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.006160257601257988
+        },
+        "2": {
+          "Total_aoaError": 126.64384460449219,
+          "azimuth_error": -126.64309692382812,
+          "elevation_error": -0.43408203125,
+          "estimated_azimuth": 163.95542907714844,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.00615596351145921
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_7": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.311824818363554,
+      "groundtruth_elevation": 89.56594703750048,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.006142764763219841,
+        "y": 8.903045066526566e-05,
+        "yaw": 0.01828117021788309,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.006142764763219841,
+        "y": 8.903045066526566e-05,
+        "yaw": 0.01828117021788309,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11979,
+      "Packets_Used": 11978,
+      "Reverse_channel_packets": 11979,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.248536,
+      "time(sec)": 0.6002010107040405
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.4287148714065552,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 108.5943374633789,
+          "azimuth_error": -108.59346771240234,
+          "elevation_error": -0.434051513671875,
+          "estimated_azimuth": 145.90528869628906,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0058264415355739774
+        },
+        "2": {
+          "Total_aoaError": 176.19815063476562,
+          "azimuth_error": 176.19761657714844,
+          "elevation_error": -0.434051513671875,
+          "estimated_azimuth": -138.8857879638672,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005821605192520272
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_8": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.303076659812255,
+      "groundtruth_elevation": 89.56595533695119,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.006258260532166645,
+        "y": 6.390417592251575e-05,
+        "yaw": 0.02277491015819407,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.006258260532166645,
+        "y": 6.390417592251575e-05,
+        "yaw": 0.02277491015819407,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11049,
+      "Packets_Used": 11048,
+      "Reverse_channel_packets": 11049,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.246488,
+      "time(sec)": 0.7212315797805786
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.5995560884475708,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 164.15602111816406,
+          "azimuth_error": 164.1554412841797,
+          "elevation_error": -0.43404388427734375,
+          "estimated_azimuth": -126.85237121582031,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005197570979560064
+        },
+        "2": {
+          "Total_aoaError": 96.56976318359375,
+          "azimuth_error": -96.56878662109375,
+          "elevation_error": -0.43404388427734375,
+          "estimated_azimuth": 133.8718719482422,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005197560573606784
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_9": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.31441781607267,
+      "groundtruth_elevation": 89.56596765790408,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.008162083045088473,
+        "y": 0.0001475595329773192,
+        "yaw": 0.03293558182348204,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.008162083045088473,
+        "y": 0.0001475595329773192,
+        "yaw": 0.03293558182348204,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 6326,
+      "Packets_Used": 6325,
+      "Reverse_channel_packets": 6326,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.180312,
+      "time(sec)": 0.3931005597114563
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.4541504979133606,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 174.19517517089844,
+          "azimuth_error": 174.19464111328125,
+          "elevation_error": -0.43402862548828125,
+          "estimated_azimuth": -136.88021850585938,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005678568674199795
+        },
+        "2": {
+          "Total_aoaError": 107.5889663696289,
+          "azimuth_error": -107.58808898925781,
+          "elevation_error": -0.43402862548828125,
+          "estimated_azimuth": 144.9025115966797,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0056658504482059785
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_10": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.314176894607535,
+      "groundtruth_elevation": 89.5658965374383,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.008149654109905485,
+        "y": 4.7615273480558495e-05,
+        "yaw": 0.02304862919740971,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.008149654109905485,
+        "y": 4.7615273480558495e-05,
+        "yaw": 0.02304862919740971,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11018,
+      "Packets_Used": 11017,
+      "Reverse_channel_packets": 11018,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.246488,
+      "time(sec)": 0.45874306559562683
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.696451723575592,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 157.14764404296875,
+          "azimuth_error": 157.1470489501953,
+          "elevation_error": -0.43410491943359375,
+          "estimated_azimuth": -119.83287048339844,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.00521038344754924
+        },
+        "2": {
+          "Total_aoaError": 88.53646087646484,
+          "azimuth_error": -88.535400390625,
+          "elevation_error": -0.43410491943359375,
+          "estimated_azimuth": 125.84957885742188,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005196081129556484
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_11": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.314255726095375,
+      "groundtruth_elevation": 89.56587507777756,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.0073707500903009765,
+        "y": 0.0001058049202578141,
+        "yaw": 0.03155519666021141,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.0073707500903009765,
+        "y": 0.0001058049202578141,
+        "yaw": 0.03155519666021141,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 10776,
+      "Packets_Used": 10775,
+      "Reverse_channel_packets": 10776,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.244488,
+      "time(sec)": 0.40354377031326294
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.6657993793487549,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 159.15328979492188,
+          "azimuth_error": 159.15269470214844,
+          "elevation_error": -0.4341278076171875,
+          "estimated_azimuth": -121.83843994140625,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005110848025663324
+        },
+        "2": {
+          "Total_aoaError": 92.5474853515625,
+          "azimuth_error": -92.54647064208984,
+          "elevation_error": -0.4341278076171875,
+          "estimated_azimuth": 129.8607177734375,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005099587605545805
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_12": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.30940389910905,
+      "groundtruth_elevation": 89.56586300373498,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.00765951179439728,
+        "y": 0.00011016015554830361,
+        "yaw": 0.03076840035749152,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.00765951179439728,
+        "y": 0.00011016015554830361,
+        "yaw": 0.03076840035749152,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 10869,
+      "Packets_Used": 10868,
+      "Reverse_channel_packets": 10869,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.246104,
+      "time(sec)": 0.4640316665172577
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 1.010485291481018,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 136.08445739746094,
+          "azimuth_error": 136.08377075195312,
+          "elevation_error": -0.43413543701171875,
+          "estimated_azimuth": -98.77437591552734,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.004302507762562593
+        },
+        "2": {
+          "Total_aoaError": 70.49137878417969,
+          "azimuth_error": -70.49004364013672,
+          "elevation_error": -0.43413543701171875,
+          "estimated_azimuth": 107.79944610595703,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.004295380545924489
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_14": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.311638966830024,
+      "groundtruth_elevation": 89.5659141937939,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.006416129453630645,
+        "y": 4.2796488478029186e-05,
+        "yaw": 0.014008904712591147,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.006416129453630645,
+        "y": 4.2796488478029186e-05,
+        "yaw": 0.014008904712591147,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11051,
+      "Packets_Used": 11050,
+      "Reverse_channel_packets": 11051,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.246488,
+      "time(sec)": 0.43484634160995483
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 1.0515044927597046,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 50.433963775634766,
+          "azimuth_error": -50.43209457397461,
+          "elevation_error": -0.43408203125,
+          "estimated_azimuth": 87.74373626708984,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0038347642060544075
+        },
+        "2": {
+          "Total_aoaError": 121.04500579833984,
+          "azimuth_error": 121.04422760009766,
+          "elevation_error": -0.43408203125,
+          "estimated_azimuth": -83.73258972167969,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.003810517721619337
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_15": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.31386119512056,
+      "groundtruth_elevation": 89.56595086463633,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.007953006157895466,
+        "y": 0.00012647623893243974,
+        "yaw": 0.030219926324951154,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.007953006157895466,
+        "y": 0.00012647623893243974,
+        "yaw": 0.030219926324951154,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11006,
+      "Packets_Used": 11005,
+      "Reverse_channel_packets": 11006,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.2447,
+      "time(sec)": 0.40012243390083313
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.6563565731048584,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 161.158447265625,
+          "azimuth_error": 161.15786743164062,
+          "elevation_error": -0.434051513671875,
+          "estimated_azimuth": -123.84400939941406,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.004942592114849951
+        },
+        "2": {
+          "Total_aoaError": 94.55343627929688,
+          "azimuth_error": -94.55243682861328,
+          "elevation_error": -0.434051513671875,
+          "estimated_azimuth": 131.86630249023438,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.004940290602259723
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_16": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.3197903172719,
+      "groundtruth_elevation": 89.56588255845084,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.007313784944839337,
+        "y": 7.36524175778755e-05,
+        "yaw": 0.021992735142755394,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.007313784944839337,
+        "y": 7.36524175778755e-05,
+        "yaw": 0.021992735142755394,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 10772,
+      "Packets_Used": 10771,
+      "Reverse_channel_packets": 10772,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.244568,
+      "time(sec)": 0.41211140155792236
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.8114434480667114,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 148.12823486328125,
+          "azimuth_error": 148.12759399414062,
+          "elevation_error": -0.43412017822265625,
+          "estimated_azimuth": -110.80780029296875,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.00573061435692618
+        },
+        "2": {
+          "Total_aoaError": 80.50867462158203,
+          "azimuth_error": -80.50750732421875,
+          "elevation_error": -0.43412017822265625,
+          "estimated_azimuth": 117.82730102539062,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.00572612481473277
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_17": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.31093831411567,
+      "groundtruth_elevation": 89.56582379555365,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.007096670124259272,
+        "y": 7.293719072045107e-05,
+        "yaw": 0.021864850557400135,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.007096670124259272,
+        "y": 7.293719072045107e-05,
+        "yaw": 0.021864850557400135,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 10919,
+      "Packets_Used": 10918,
+      "Reverse_channel_packets": 10919,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.246236,
+      "time(sec)": 0.42048439383506775
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.8764315843582153,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 148.119384765625,
+          "azimuth_error": 148.11874389648438,
+          "elevation_error": -0.434173583984375,
+          "estimated_azimuth": -110.80780029296875,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.004492732160847378
+        },
+        "2": {
+          "Total_aoaError": 80.51752471923828,
+          "azimuth_error": -80.516357421875,
+          "elevation_error": -0.434173583984375,
+          "estimated_azimuth": 117.82730102539062,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.004492488756489749
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_18": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.31680331346596,
+      "groundtruth_elevation": 89.56579049644634,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.007320362969853053,
+        "y": 5.571727123013107e-05,
+        "yaw": 0.022001668359755772,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.007320362969853053,
+        "y": 5.571727123013107e-05,
+        "yaw": 0.022001668359755772,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 6182,
+      "Packets_Used": 6181,
+      "Reverse_channel_packets": 6182,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.17916,
+      "time(sec)": 0.39971455931663513
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.6256449818611145,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 147.69776916503906,
+          "azimuth_error": -147.69712829589844,
+          "elevation_error": -0.43421173095703125,
+          "estimated_azimuth": -174.98606872558594,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005407950286939973
+        },
+        "2": {
+          "Total_aoaError": 30.37432289123535,
+          "azimuth_error": -30.371219635009766,
+          "elevation_error": -0.43421173095703125,
+          "estimated_azimuth": 67.68801879882812,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0022035693433514656
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_19": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.32078704503749,
+      "groundtruth_elevation": 89.56596907327186,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.00864644356916274,
+        "y": 9.18807422678608e-05,
+        "yaw": 0.01979865637012942,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.00864644356916274,
+        "y": 9.18807422678608e-05,
+        "yaw": 0.01979865637012942,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11888,
+      "Packets_Used": 11887,
+      "Reverse_channel_packets": 11888,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.248412,
+      "time(sec)": 0.3782510757446289
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.5406118035316467,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 165.17649841308594,
+          "azimuth_error": 165.17593383789062,
+          "elevation_error": -0.43402862548828125,
+          "estimated_azimuth": -127.85515594482422,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005909132893884317
+        },
+        "2": {
+          "Total_aoaError": 96.55205535888672,
+          "azimuth_error": -96.55107879638672,
+          "elevation_error": -0.43402862548828125,
+          "estimated_azimuth": 133.8718719482422,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005904277130000573
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_20": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.311836239790104,
+      "groundtruth_elevation": 89.56587699493846,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.006858609716701274,
+        "y": 6.505510356472175e-05,
+        "yaw": 0.02190045064017111,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.006858609716701274,
+        "y": 6.505510356472175e-05,
+        "yaw": 0.02190045064017111,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11027,
+      "Packets_Used": 11026,
+      "Reverse_channel_packets": 11027,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.244696,
+      "time(sec)": 0.40228062868118286
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.5419543981552124,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 163.16200256347656,
+          "azimuth_error": 163.1614227294922,
+          "elevation_error": -0.43412017822265625,
+          "estimated_azimuth": -125.84957885742188,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0060087168204542496
+        },
+        "2": {
+          "Total_aoaError": 95.5582275390625,
+          "azimuth_error": -95.55724334716797,
+          "elevation_error": -0.43412017822265625,
+          "estimated_azimuth": 132.86907958984375,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.005995988392400329
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_21": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.32165481556991,
+      "groundtruth_elevation": 89.56572410560798,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.007068607289977235,
+        "y": 7.112197391447755e-05,
+        "yaw": 0.013893374508488755,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.007068607289977235,
+        "y": 7.112197391447755e-05,
+        "yaw": 0.013893374508488755,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11234,
+      "Packets_Used": 11233,
+      "Reverse_channel_packets": 11234,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.247,
+      "time(sec)": 0.39431601762771606
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.6326450109481812,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 158.15789794921875,
+          "azimuth_error": 158.1573028564453,
+          "elevation_error": -0.43427276611328125,
+          "estimated_azimuth": -120.83565521240234,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.006269504696596389
+        },
+        "2": {
+          "Total_aoaError": 89.53176879882812,
+          "azimuth_error": -89.53071594238281,
+          "elevation_error": -0.43427276611328125,
+          "estimated_azimuth": 126.85237121582031,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0062629929793781534
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_22": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.313584403040636,
+      "groundtruth_elevation": 89.56575288067967,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.006083328585284593,
+        "y": 4.6757197321689885e-05,
+        "yaw": 0.01457409671686814,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.006083328585284593,
+        "y": 4.6757197321689885e-05,
+        "yaw": 0.01457409671686814,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11178,
+      "Packets_Used": 11177,
+      "Reverse_channel_packets": 11178,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.246876,
+      "time(sec)": 0.38415461778640747
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.6683098673820496,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 156.14427185058594,
+          "azimuth_error": 156.14366149902344,
+          "elevation_error": -0.4342498779296875,
+          "estimated_azimuth": -118.83008575439453,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.00610001183560506
+        },
+        "2": {
+          "Total_aoaError": 87.53428649902344,
+          "azimuth_error": -87.53321075439453,
+          "elevation_error": -0.4342498779296875,
+          "estimated_azimuth": 124.84679412841797,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.006089693028367334
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_23": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.31465748548807,
+      "groundtruth_elevation": 89.56580515076519,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.0067446080194363996,
+        "y": 7.565261439383579e-05,
+        "yaw": 0.014695877572447807,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.0067446080194363996,
+        "y": 7.565261439383579e-05,
+        "yaw": 0.014695877572447807,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 6750,
+      "Packets_Used": 6749,
+      "Reverse_channel_packets": 6750,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.1807,
+      "time(sec)": 0.36476144194602966
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.6349470019340515,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 158.15090942382812,
+          "azimuth_error": 158.1503143310547,
+          "elevation_error": -0.43419647216796875,
+          "estimated_azimuth": -120.83565521240234,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.006096179218935894
+        },
+        "2": {
+          "Total_aoaError": 89.53876495361328,
+          "azimuth_error": -89.53771209716797,
+          "elevation_error": -0.43419647216796875,
+          "estimated_azimuth": 126.85237121582031,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.0060959595183232166
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_24": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.34271395254293,
+      "groundtruth_elevation": 89.56564284399285,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.0067268086419743295,
+        "y": 6.10862801190662e-05,
+        "yaw": 0.010903801731343504,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.0067268086419743295,
+        "y": 6.10862801190662e-05,
+        "yaw": 0.010903801731343504,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 10875,
+      "Packets_Used": 10874,
+      "Reverse_channel_packets": 10875,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.246104,
+      "time(sec)": 0.379791796207428
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.47159233689308167,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 98.53567504882812,
+          "azimuth_error": -98.53472137451172,
+          "elevation_error": -0.434356689453125,
+          "estimated_azimuth": 135.87744140625,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.006660156084175977
+        },
+        "2": {
+          "Total_aoaError": 169.20957946777344,
+          "azimuth_error": 169.20901489257812,
+          "elevation_error": -0.434356689453125,
+          "estimated_azimuth": -131.86630249023438,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.006652440592010018
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  },
+  "run_25": {
+    "a_INFO_Transmitting_robot": {
+      "MAC_ID": "00:00:00:00:00:bb",
+      "Name": "tx1",
+      "groundtruth_azimuth": 37.34198407907726,
+      "groundtruth_elevation": 89.56566118325046,
+      "groundtruth_position": {
+        "x": 8.399999618530273,
+        "y": 6.400000095367432,
+        "z": 0.07999999821186066
+      }
+    },
+    "b_INFO_Receiving_robot": {
+      "displacement_type": "2D",
+      "estimated_start_position": {
+        "x": 0.007676125484446824,
+        "y": 9.133696284764083e-05,
+        "yaw": 0.019934147926623173,
+        "z": 0.0
+      },
+      "groundtruth_start_position": {
+        "x": 0.007676125484446824,
+        "y": 9.133696284764083e-05,
+        "yaw": 0.019934147926623173,
+        "z": 0.0
+      },
+      "id": 1
+    },
+    "c_INFO_Performance": {
+      "Forward_channel_packets": 11817,
+      "Packets_Used": 11816,
+      "Reverse_channel_packets": 11817,
+      "azimuth_profile_resolution": 360,
+      "elevation_profile_resolution": 1,
+      "memory(GB)": 0.246492,
+      "time(sec)": 0.3696184456348419
+    },
+    "d_INFO_AOA_profile": {
+      "Peaks_above_threshold": 7,
+      "Profile_variance": 0.5326526165008545,
+      "Top_N_peaks": {
+        "1": {
+          "Total_aoaError": 96.5308609008789,
+          "azimuth_error": -96.5298843383789,
+          "elevation_error": -0.4343414306640625,
+          "estimated_azimuth": 133.8718719482422,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.006464956254888845
+        },
+        "2": {
+          "Total_aoaError": 164.19493103027344,
+          "azimuth_error": 164.19435119628906,
+          "elevation_error": -0.4343414306640625,
+          "estimated_azimuth": -126.85237121582031,
+          "estimated_elevation": 90.0,
+          "magnitude": 0.006449479389950432
+        }
+      },
+      "Top_N_threshold": 10
+    }
+  }
+}

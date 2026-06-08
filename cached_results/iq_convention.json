@@ -1,0 +1,10 @@
+{
+  "test1_self_drift_mean": -197.08298882846478,
+  "test1_peer_drift_mean": 199.81100758255783,
+  "test1_opposite_drift": true,
+  "test4_diff_stability": 1.816213006364726,
+  "test4_sum_stability": 1.8171973995508597,
+  "test4_diff_more_stable": true,
+  "test4_conclusion": "same_convention_both_wrong",
+  "n_static_packets": 3000
+}
