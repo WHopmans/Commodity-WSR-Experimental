@@ -6,7 +6,8 @@ Capture scripts, analysis, and figure-generation code accompanying the MSc thesi
 
 - `avular-robot/`: ROS2 capture and trajectory scripts for the Avular Origin One. `run_experiment.py` drives the robot in a circle while recording aligned odometry.
 - `analysis/`: Python investigations of CYW43455 CSI quality: phase noise, forward-reverse products, cross-subcarrier coherence, Intel 5300 comparison. The `deep_investigation*.py` chain documents successive iterations that produced the thesis findings.
-- `figures/`: Scripts that build the cornerstone figures in the thesis (Intel vs CYW43455 per-subcarrier comparison, dphase histograms, CFO static-period analysis, raw vs averaged dphase).
+- `figures/`: Scripts that build the cornerstone figures in the thesis (Intel vs CYW43455 per-subcarrier comparison, dphase histograms, CFO static-period analysis, raw vs averaged dphase, estimator comparison, packet sweep, baseline validation, phase evolution).
+- `batch/`: Dated batch drivers and config generators used to run the experiment campaigns on the toolbox (parameter sweeps, estimator comparisons, overnight runs). These call `./src/wsr` from the toolbox checkout.
 - `matlab/`: Monte Carlo simulations (SNR and phase-noise sweeps) and MATLAB-side noise analysis. See `matlab/README.md` for the dependency on Dijkstra's framework.
 - `cached_results/`: Pre-computed intermediate JSON/CSV outputs that the figure-building scripts read. Includes the Dataset V Bartlett run, the 17-dataset Intel per-subcarrier noise aggregate, the Bartlett/MUSIC/smoothed-MUSIC estimator comparison, the K=30 ablation summary, the I/Q convention analysis, the packet-sweep results, and the baseline-validation reproduction on the Sloot Intel datasets. Regeneratable by running the corresponding scripts on the raw data, included here to make the figure builders runnable standalone.
 
